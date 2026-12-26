@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<!--
+Adapted from the Vinyl Sleeve template: https://github.com/beydemirfurkan/awesome-github-profile
+
+MIT License
+
+Copyright (c) 2026 Awesome GitHub Profile contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<title id="t">Minh Huy Le Doan, Full Stack and DevOps Engineer</title>
+<desc id="d">A record sleeve with the disc half pulled out. The tracklist is five projects.</desc>
+<style>.spin{animation:s 24s linear infinite}@keyframes s{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.spin{animation:none}}</style>
+<defs>
+<radialGradient id="disc" cx=".42" cy=".36" r=".72"><stop offset="0" stop-color="#2f2621"/><stop offset=".55" stop-color="#1a1411"/><stop offset="1" stop-color="#0c0908"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="31"/><feColorMatrix values="0 0 0 0 .14 0 0 0 0 .11 0 0 0 0 .08 0 0 0 .4 0"/></filter>
+<clipPath id="sleeve"><rect x="48" y="40" width="360" height="360"/></clipPath>
+<clipPath id="card"><rect width="1200" height="440" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="440" fill="#1a1412"/>
+<g transform="translate(540 220)">
+<g class="spin">
+<circle r="178" fill="url(#disc)"/>
+<g fill="none" stroke-width=".9"><circle r="72" stroke="#2b231e"/><circle r="76" stroke="#2b231e"/><circle r="80" stroke="#2b231e"/><circle r="84" stroke="#4a3d35"/><circle r="88" stroke="#2b231e"/><circle r="92" stroke="#2b231e"/><circle r="96" stroke="#2b231e"/><circle r="100" stroke="#2b231e"/><circle r="104" stroke="#2b231e"/><circle r="108" stroke="#2b231e"/><circle r="112" stroke="#4a3d35"/><circle r="116" stroke="#2b231e"/><circle r="120" stroke="#2b231e"/><circle r="124" stroke="#2b231e"/><circle r="128" stroke="#2b231e"/><circle r="132" stroke="#2b231e"/><circle r="136" stroke="#2b231e"/><circle r="140" stroke="#4a3d35"/><circle r="144" stroke="#2b231e"/><circle r="148" stroke="#2b231e"/><circle r="152" stroke="#2b231e"/><circle r="156" stroke="#2b231e"/><circle r="160" stroke="#2b231e"/><circle r="164" stroke="#2b231e"/><circle r="168" stroke="#4a3d35"/><circle r="172" stroke="#2b231e"/></g>
+<circle r="62" fill="#c8552e" stroke="#e6763f"/>
+<text y="-6" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" font-weight="700" fill="#1a0f0a" transform="translate(0 -8)">MH</text>
+<text y="34" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#3d1a0e" letter-spacing="2">GMT+7</text>
+<circle r="5" fill="#1a1412"/>
+</g>
+<circle r="178" fill="url(#sheen)"/>
+</g>
+<rect x="48" y="40" width="360" height="360" fill="#efe4d4"/>
+<g clip-path="url(#sleeve)">
+<circle cx="282" cy="158" r="118" fill="#c8552e"/>
+<g fill="none" stroke="#1c2a4a" stroke-width="1.6"><circle cx="168" cy="158" r="118" opacity=".75"/><circle cx="168" cy="158" r="86" opacity=".6"/><circle cx="168" cy="158" r="54" opacity=".45"/></g>
+<rect x="48" y="254" width="360" height="34" fill="#1c2a4a"/>
+</g>
+<text x="72" y="334" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="33" font-weight="800" fill="#15100d" letter-spacing="-.6" textLength="312" lengthAdjust="spacingAndGlyphs">Minh Huy Le Doan</text>
+<text x="72" y="367" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#5c5147">Da Nang, Vietnam</text>
+<rect x="48" y="40" width="360" height="360" filter="url(#paper)" opacity=".4"/>
+<text x="768" y="80" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#efe4d4">Full Stack &amp; DevOps Engineer</text>
+<text x="768" y="114" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#cbbba7">Web apps, APIs and AI automations</text>
+<path d="M768 142H1144" stroke="#c8552e" stroke-width="3"/>
+<text x="768" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6763f">A1</text><text x="810" y="206" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" fill="#efe4d4">Scene Text Recognition</text><text x="1144" y="206" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#b3a18d">FastAPI</text><path d="M768 220H1144" stroke="#3a3029"/><text x="768" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6763f">A2</text><text x="810" y="248" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" fill="#efe4d4">Home Appliances Chatbot</text><text x="1144" y="248" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#b3a18d">Neo4j</text><path d="M768 262H1144" stroke="#3a3029"/><text x="768" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6763f">A3</text><text x="810" y="290" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" fill="#efe4d4">English to Vietnamese</text><text x="1144" y="290" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#b3a18d">mBART50</text><path d="M768 304H1144" stroke="#3a3029"/><text x="768" y="332" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6763f">B1</text><text x="810" y="332" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" fill="#efe4d4">Visual Question Answering</text><text x="1144" y="332" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#b3a18d">RoBERTa</text><path d="M768 346H1144" stroke="#3a3029"/><text x="768" y="374" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6763f">B2</text><text x="810" y="374" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" fill="#efe4d4">Book Management</text><text x="1144" y="374" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#b3a18d">React</text>
+</g>
+</svg>
