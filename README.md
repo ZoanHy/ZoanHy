@@ -4,15 +4,15 @@ I'm a software engineer in Da Nang, Vietnam. I work mostly in Python, on backend
 
 ## Stack
 
-I use Python, FastAPI, Django, AWS and Google Cloud at work. The rest comes from personal and learning projects.
+At work I use Python, FastAPI, Django, Docker, AWS and Google Cloud. The table also includes tools from personal and learning projects.
 
 | Area | Tools |
 |:--|:--|
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts,java,dart,solidity,bash" height="40" alt="Python, JavaScript, TypeScript, Java, Dart, Solidity, Bash"> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express" height="40" alt="FastAPI, Django, Flask, Node.js, Express"><br>Django REST Framework, Pydantic |
-| **Web and mobile** | <img src="https://skillicons.dev/icons?i=react,vite,html,css,sass,bootstrap,flutter" height="40" alt="React, Vite, HTML, CSS, Sass, Bootstrap, Flutter"><br>Ant Design, Streamlit |
+| **Web and mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,sass,bootstrap,flutter" height="40" alt="React, Next.js, Vite, HTML, CSS, Sass, Bootstrap, Flutter"><br>Ant Design, Streamlit |
 | **AI and machine learning** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" height="40" alt="PyTorch, scikit-learn, OpenCV"><br>OpenAI API, LangChain, RAG, Hugging Face Transformers, YOLO, Ray Serve |
-| **Data** | <img src="https://skillicons.dev/icons?i=mongodb,sqlite" height="40" alt="MongoDB, SQLite"><br>Neo4j, Chroma, pandas, NumPy |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,sqlite" height="40" alt="PostgreSQL, MySQL, Redis, MongoDB, SQLite"><br>Neo4j, Chroma, pandas, NumPy |
 | **Cloud and DevOps** | <img src="https://skillicons.dev/icons?i=docker,aws,gcp,githubactions,vercel,linux,git" height="40" alt="Docker, AWS, Google Cloud, GitHub Actions, Vercel, Linux, Git"> |
 | **Automation and testing** | n8n, web scraping (Beautiful Soup, lxml), Playwright, pytest |
 
